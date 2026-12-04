@@ -23,11 +23,11 @@ API para gerenciamento de catálogo de jogos.
 )
 
 app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+                    CORSMiddleware,
+                    allow_origins=["*"],
+                    allow_methods=["*"],
+                    allow_headers=["*"],
+                   )
 
 app.include_router(plataformas.router)
 app.include_router(jogos.router)

@@ -15,4 +15,4 @@ env/
 Thumbs.db
 
 # Banco de dados local (remova a linha abaixo se quiser enviar o .db com os dados iniciais)
-# *.db
+*.db
